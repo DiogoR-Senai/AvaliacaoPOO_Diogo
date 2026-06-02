@@ -1,0 +1,14 @@
+C:\Users\32789624\Documents\AvaliaçãoPOO_Diogo\bin\Debug\net8.0\AvaliaçãoPOO_Diogo.exe
+C:\Users\32789624\Documents\AvaliaçãoPOO_Diogo\bin\Debug\net8.0\AvaliaçãoPOO_Diogo.deps.json
+C:\Users\32789624\Documents\AvaliaçãoPOO_Diogo\bin\Debug\net8.0\AvaliaçãoPOO_Diogo.runtimeconfig.json
+C:\Users\32789624\Documents\AvaliaçãoPOO_Diogo\bin\Debug\net8.0\AvaliaçãoPOO_Diogo.dll
+C:\Users\32789624\Documents\AvaliaçãoPOO_Diogo\bin\Debug\net8.0\AvaliaçãoPOO_Diogo.pdb
+C:\Users\32789624\Documents\AvaliaçãoPOO_Diogo\obj\Debug\net8.0\AvaliaçãoPOO_Diogo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\32789624\Documents\AvaliaçãoPOO_Diogo\obj\Debug\net8.0\AvaliaçãoPOO_Diogo.AssemblyInfoInputs.cache
+C:\Users\32789624\Documents\AvaliaçãoPOO_Diogo\obj\Debug\net8.0\AvaliaçãoPOO_Diogo.AssemblyInfo.cs
+C:\Users\32789624\Documents\AvaliaçãoPOO_Diogo\obj\Debug\net8.0\AvaliaçãoPOO_Diogo.csproj.CoreCompileInputs.cache
+C:\Users\32789624\Documents\AvaliaçãoPOO_Diogo\obj\Debug\net8.0\AvaliaçãoPOO_Diogo.dll
+C:\Users\32789624\Documents\AvaliaçãoPOO_Diogo\obj\Debug\net8.0\refint\AvaliaçãoPOO_Diogo.dll
+C:\Users\32789624\Documents\AvaliaçãoPOO_Diogo\obj\Debug\net8.0\AvaliaçãoPOO_Diogo.pdb
+C:\Users\32789624\Documents\AvaliaçãoPOO_Diogo\obj\Debug\net8.0\AvaliaçãoPOO_Diogo.genruntimeconfig.cache
+C:\Users\32789624\Documents\AvaliaçãoPOO_Diogo\obj\Debug\net8.0\ref\AvaliaçãoPOO_Diogo.dll
